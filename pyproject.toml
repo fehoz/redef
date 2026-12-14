@@ -1,0 +1,4 @@
+[project]
+name = "redef"
+version = "0.1.0"
+description = "redef: compact text utility for lcs ratio (python)"
